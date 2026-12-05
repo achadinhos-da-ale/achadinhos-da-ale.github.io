@@ -119,7 +119,7 @@ function render(){
 
   $("#info").textContent = raw
     ? (lista.length ? `${lista.length} achado${lista.length>1?"s":""} encontrado${lista.length>1?"s":""}` : "")
-    : `${lista.length} achadinhos • os mais novos primeiro`;
+    : `${lista.length} achadinho${lista.length>1?"s":""} • os mais novos primeiro`;
 
   $("#grade").innerHTML = lista.length ? lista.map(p => `
     <article class="card">
