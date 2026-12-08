@@ -7,6 +7,15 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 13, nome: "Kit 6 peças bebê menino", loja: "Shopee", preco: "", de: "", foto: "img/produto13.jpg", link: "https://s.shopee.com.br/4B27IYsfpq" },
+  { numero: 12, nome: "Copo térmico infantil Buba", loja: "Shopee", preco: "", de: "", foto: "img/produto12.jpg", link: "https://s.shopee.com.br/1W1LlyMZIt" },
+  { numero: 11, nome: "Kit Seda Cachos Definidos", loja: "Shopee", preco: "", de: "", foto: "img/produto11.jpg", link: "https://s.shopee.com.br/5fqui1TQw2" },
+  { numero: 10, nome: "Colônia Dr. Botica Boti Baby", loja: "Shopee", preco: "", de: "", foto: "img/produto10.jpg", link: "https://s.shopee.com.br/AKckGXvHUj" },
+  { numero: 9, nome: "Lava-roupas OMO líquido 1,8L", loja: "Shopee", preco: "", de: "", foto: "img/produto9.jpg", link: "https://s.shopee.com.br/1LhvXQqxBH" },
+  { numero: 8, nome: "Conjunto alfaiataria Juliana", loja: "Shopee", preco: "", de: "", foto: "img/produto8.jpg", link: "https://s.shopee.com.br/7VIXlodyx0" },
+  { numero: 7, nome: "Poltrona orgânica bouclé com puff", loja: "Shopee", preco: "", de: "", foto: "img/produto7.jpg", link: "https://s.shopee.com.br/2qWiCiZt8L" },
+  { numero: 6, nome: "Vestido longo de viscolinho", loja: "Shopee", preco: "", de: "", foto: "img/produto6.jpg", link: "https://s.shopee.com.br/8KrekNue8E" },
+  { numero: 5, nome: "Cortador de legumes 14 em 1", loja: "Shopee", preco: "", de: "", foto: "img/produto5.jpg", link: "https://s.shopee.com.br/20xbBB9t5d" },
   { numero: 4, nome: "Mochila Puket color block rosa", loja: "Shopee", preco: "", de: "", foto: "img/produto4.jpg", link: "https://s.shopee.com.br/5VXRPGRSxF" },
   { numero: 3, nome: "Potes de vidro herméticos 370ml", loja: "Shopee", preco: "", de: "", foto: "img/produto3.jpg", link: "https://s.shopee.com.br/50bB92YfgK" },
   { numero: 2, nome: "Kit mochila de rodinha Patrulha Canina", loja: "Shopee", preco: "", de: "", foto: "img/produto2.jpg", link: "https://s.shopee.com.br/4B23onXMHh" },
