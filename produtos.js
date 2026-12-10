@@ -7,6 +7,16 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 23, nome: "Máquina de waffles elétrica", loja: "Shopee", preco: "", de: "", foto: "img/produto23.jpg", link: "https://s.shopee.com.br/7fc2Ik3Zc6" },
+  { numero: 22, nome: "Cadeira ninho suspenso de fibra", loja: "Shopee", preco: "", de: "", foto: "img/produto22.jpg", link: "https://s.shopee.com.br/7fc2IfaOI8" },
+  { numero: 21, nome: "Kit mochila 3D Skye Patrulha Canina", loja: "Shopee", preco: "", de: "", foto: "img/produto21.jpg", link: "https://s.shopee.com.br/1BOXJdBjA2" },
+  { numero: 20, nome: "Kit 4 utensílios de silicone rosa", loja: "Shopee", preco: "", de: "", foto: "img/produto20.jpg", link: "https://s.shopee.com.br/3B9ajDQrQ5" },
+  { numero: 19, nome: "Kit 19 utensílios de cozinha", loja: "Shopee", preco: "", de: "", foto: "img/produto19.jpg", link: "https://s.shopee.com.br/7VIZssVJ5P" },
+  { numero: 18, nome: "Centopeia musical Buba", loja: "Shopee", preco: "", de: "", foto: "img/produto18.jpg", link: "https://s.shopee.com.br/2gDJhnExhj" },
+  { numero: 17, nome: "Cozinha infantil retrô com geladeira", loja: "Shopee", preco: "", de: "", foto: "img/produto17.jpg", link: "https://s.shopee.com.br/20xcuwPjug" },
+  { numero: 16, nome: "Brinquedo musical Preguicinha", loja: "Shopee", preco: "", de: "", foto: "img/produto16.jpg", link: "https://s.shopee.com.br/1Lhw7HLecZ" },
+  { numero: 15, nome: "Kit L'Oréal Absolut Repair", loja: "Shopee", preco: "", de: "", foto: "img/produto15.jpg", link: "https://s.shopee.com.br/gSF9zpryn" },
+  { numero: 14, nome: "Motinha infantil 4 rodas", loja: "Shopee", preco: "", de: "", foto: "img/produto14.jpg", link: "https://s.shopee.com.br/BVv3FeEaO" },
   { numero: 13, nome: "Kit 6 peças bebê menino", loja: "Shopee", preco: "", de: "", foto: "img/produto13.jpg", link: "https://s.shopee.com.br/4B27IYsfpq" },
   { numero: 12, nome: "Copo térmico infantil Buba", loja: "Shopee", preco: "", de: "", foto: "img/produto12.jpg", link: "https://s.shopee.com.br/1W1LlyMZIt" },
   { numero: 11, nome: "Kit Seda Cachos Definidos", loja: "Shopee", preco: "", de: "", foto: "img/produto11.jpg", link: "https://s.shopee.com.br/5fqui1TQw2" },
