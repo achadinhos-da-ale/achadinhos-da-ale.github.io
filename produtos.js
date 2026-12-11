@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 29, nome: "Fralda de boca bordada com nome", loja: "Shopee", preco: "", de: "", foto: "img/produto29.jpg", link: "https://s.shopee.com.br/907RrWf9yk" },
+  { numero: 28, nome: "Banheira dobrável de bebê premium", loja: "Shopee", preco: "", de: "", foto: "img/produto28.jpg", link: "https://s.shopee.com.br/3qPLh5eGEo" },
+  { numero: 27, nome: "Luz noturna projetor de dinossauro", loja: "Shopee", preco: "", de: "", foto: "img/produto27.jpg", link: "https://s.shopee.com.br/7fc4CK2gi2" },
+  { numero: 26, nome: "Caneta 3D infantil com 3 filamentos", loja: "Shopee", preco: "", de: "", foto: "img/produto26.jpg", link: "https://s.shopee.com.br/2BH7cyWjRs" },
+  { numero: 25, nome: "Prancha alisadora Titanium 450°F", loja: "Shopee", preco: "", de: "", foto: "img/produto25.jpg", link: "https://s.shopee.com.br/4Vf20jDUbu" },
+  { numero: 24, nome: "Lava-louças portátil Praxis", loja: "Shopee", preco: "", de: "", foto: "img/produto24.jpg", link: "https://s.shopee.com.br/9V3gqG5Ttj" },
   { numero: 23, nome: "Máquina de waffles elétrica", loja: "Shopee", preco: "", de: "", foto: "img/produto23.jpg", link: "https://s.shopee.com.br/7fc2Ik3Zc6" },
   { numero: 22, nome: "Cadeira ninho suspenso de fibra", loja: "Shopee", preco: "", de: "", foto: "img/produto22.jpg", link: "https://s.shopee.com.br/7fc2IfaOI8" },
   { numero: 21, nome: "Kit mochila 3D Skye Patrulha Canina", loja: "Shopee", preco: "", de: "", foto: "img/produto21.jpg", link: "https://s.shopee.com.br/1BOXJdBjA2" },
