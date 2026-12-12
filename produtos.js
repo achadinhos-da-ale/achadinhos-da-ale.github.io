@@ -7,6 +7,10 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 33, nome: "Boneca Metoo Candy School", loja: "Shopee", preco: "", de: "", foto: "img/produto33.jpg", link: "https://s.shopee.com.br/6fjYfrzgjj" },
+  { numero: 32, nome: "Kit 5 fraldas bordadas com nome", loja: "Shopee", preco: "", de: "", foto: "img/produto32.jpg", link: "https://s.shopee.com.br/5AukmOtBqz" },
+  { numero: 31, nome: "Estojo escolar 4 camadas 72 furos", loja: "Shopee", preco: "", de: "", foto: "img/produto31.jpg", link: "https://s.shopee.com.br/1BOaNYy9NM" },
+  { numero: 30, nome: "Meia de compressão (kit 3 pares)", loja: "Shopee", preco: "", de: "", foto: "img/produto30.jpg", link: "https://s.shopee.com.br/30qEE1LuT7" },
   { numero: 29, nome: "Fralda de boca bordada com nome", loja: "Shopee", preco: "", de: "", foto: "img/produto29.jpg", link: "https://s.shopee.com.br/907RrWf9yk" },
   { numero: 28, nome: "Banheira dobrável de bebê premium", loja: "Shopee", preco: "", de: "", foto: "img/produto28.jpg", link: "https://s.shopee.com.br/3qPLh5eGEo" },
   { numero: 27, nome: "Luz noturna projetor de dinossauro", loja: "Shopee", preco: "", de: "", foto: "img/produto27.jpg", link: "https://s.shopee.com.br/7fc4CK2gi2" },
