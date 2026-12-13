@@ -7,6 +7,10 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 37, nome: "Sérum facial Melu by Ruby Rose", loja: "Shopee", preco: "", de: "", foto: "img/produto37.jpg", link: "https://s.shopee.com.br/qlnKu0B52" },
+  { numero: 36, nome: "Loção hidratante CeraVe 200ml", loja: "Shopee", preco: "", de: "", foto: "img/produto36.jpg", link: "https://s.shopee.com.br/LpWjvqRCy" },
+  { numero: 35, nome: "Kit 10 caixas de lembrancinha de Natal", loja: "Shopee", preco: "", de: "", foto: "img/produto35.jpg", link: "https://s.shopee.com.br/AKcr9IpkVg" },
+  { numero: 34, nome: "Triciclo infantil com haste", loja: "Shopee", preco: "", de: "", foto: "img/produto34.jpg", link: "https://s.shopee.com.br/3LT6oYr6Bx" },
   { numero: 33, nome: "Boneca Metoo Candy School", loja: "Shopee", preco: "", de: "", foto: "img/produto33.jpg", link: "https://s.shopee.com.br/6fjYfrzgjj" },
   { numero: 32, nome: "Kit 5 fraldas bordadas com nome", loja: "Shopee", preco: "", de: "", foto: "img/produto32.jpg", link: "https://s.shopee.com.br/5AukmOtBqz" },
   { numero: 31, nome: "Estojo escolar 4 camadas 72 furos", loja: "Shopee", preco: "", de: "", foto: "img/produto31.jpg", link: "https://s.shopee.com.br/1BOaNYy9NM" },
