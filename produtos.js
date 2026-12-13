@@ -7,6 +7,11 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 42, nome: "Cômoda infantil organizadora 4 gavetas", loja: "Shopee", preco: "", de: "", foto: "img/produto42.jpg", link: "https://s.shopee.com.br/9pgd7PUXtu" },
+  { numero: 41, nome: "Sandália rasteira com strass", loja: "Shopee", preco: "", de: "", foto: "img/produto41.jpg", link: "https://s.shopee.com.br/9KkMUdLdat" },
+  { numero: 40, nome: "Playground infantil 6 em 1", loja: "Shopee", preco: "", de: "", foto: "img/produto40.jpg", link: "https://s.shopee.com.br/8po5v3u0f2" },
+  { numero: 39, nome: "Kit 3 macacões de bebê 100% algodão", loja: "Shopee", preco: "", de: "", foto: "img/produto39.jpg", link: "https://s.shopee.com.br/1Li4zasU2s" },
+  { numero: 38, nome: "Sandália Mini Melissa Fly", loja: "Shopee", preco: "", de: "", foto: "img/produto38.jpg", link: "https://s.shopee.com.br/40ip4mSc4v" },
   { numero: 37, nome: "Sérum facial Melu by Ruby Rose", loja: "Shopee", preco: "", de: "", foto: "img/produto37.jpg", link: "https://s.shopee.com.br/qlnKu0B52" },
   { numero: 36, nome: "Loção hidratante CeraVe 200ml", loja: "Shopee", preco: "", de: "", foto: "img/produto36.jpg", link: "https://s.shopee.com.br/LpWjvqRCy" },
   { numero: 35, nome: "Kit 10 caixas de lembrancinha de Natal", loja: "Shopee", preco: "", de: "", foto: "img/produto35.jpg", link: "https://s.shopee.com.br/AKcr9IpkVg" },
