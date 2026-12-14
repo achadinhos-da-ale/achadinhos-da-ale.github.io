@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 48, nome: "Kit escolar Panda ou Astronauta com rodinhas", loja: "Shopee", preco: "", de: "", foto: "img/produto48.jpg", link: "https://s.shopee.com.br/80EzTil98P" },
+  { numero: 47, nome: "Kit mochila de rodinhas Sereia", loja: "Shopee", preco: "", de: "", foto: "img/produto47.jpg", link: "https://s.shopee.com.br/7pvZGktt4U" },
+  { numero: 46, nome: "Cama montessoriana solteiro rosa", loja: "Shopee", preco: "", de: "", foto: "img/produto46.jpg", link: "https://s.shopee.com.br/60Tv64jZCB" },
+  { numero: 45, nome: "Bicicleta scooter elétrica 500W", loja: "Shopee", preco: "", de: "", foto: "img/produto45.jpg", link: "https://s.shopee.com.br/4fyXUqLDmf" },
+  { numero: 44, nome: "Casinha de boneca Castelo da Princesa com LED", loja: "Shopee", preco: "", de: "", foto: "img/produto44.jpg", link: "https://s.shopee.com.br/3LT9vEE5ir" },
+  { numero: 43, nome: "Kit mochila K-Pop Guerreiras 3 peças", loja: "Shopee", preco: "", de: "", foto: "img/produto43.jpg", link: "https://s.shopee.com.br/1ChwKXJb8" },
   { numero: 42, nome: "Cômoda infantil organizadora 4 gavetas", loja: "Shopee", preco: "", de: "", foto: "img/produto42.jpg", link: "https://s.shopee.com.br/9pgd7PUXtu" },
   { numero: 41, nome: "Sandália rasteira com strass", loja: "Shopee", preco: "", de: "", foto: "img/produto41.jpg", link: "https://s.shopee.com.br/9KkMUdLdat" },
   { numero: 40, nome: "Playground infantil 6 em 1", loja: "Shopee", preco: "", de: "", foto: "img/produto40.jpg", link: "https://s.shopee.com.br/8po5v3u0f2" },
