@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 54, nome: "Cadeira de praia alta dobrável", loja: "Shopee", preco: "", de: "", foto: "img/produto54.jpg", link: "https://s.shopee.com.br/5qAWG7RkeI" },
+  { numero: 53, nome: "Toalha poncho infantil com capuz", loja: "Shopee", preco: "", de: "", foto: "img/produto53.jpg", link: "https://s.shopee.com.br/8AYQlZzs39" },
+  { numero: 52, nome: "Jogo de panelas cerâmica antiaderente", loja: "Shopee", preco: "", de: "", foto: "img/produto52.jpg", link: "https://s.shopee.com.br/W902eASXk" },
+  { numero: 51, nome: "Jogo americano sousplat trançado dourado", loja: "Shopee", preco: "", de: "", foto: "img/produto51.jpg", link: "https://s.shopee.com.br/6fjdGvjbKi" },
+  { numero: 50, nome: "Kit 6 taças de vidro Diamante 330ml", loja: "Shopee", preco: "", de: "", foto: "img/produto50.jpg", link: "https://s.shopee.com.br/1BOgjeEbAM" },
+  { numero: 49, nome: "Trator elétrico infantil com reboque 12V", loja: "Shopee", preco: "", de: "", foto: "img/produto49.jpg", link: "https://s.shopee.com.br/50bPIc6QQX" },
   { numero: 48, nome: "Kit escolar Panda ou Astronauta com rodinhas", loja: "Shopee", preco: "", de: "", foto: "img/produto48.jpg", link: "https://s.shopee.com.br/80EzTil98P" },
   { numero: 47, nome: "Kit mochila de rodinhas Sereia", loja: "Shopee", preco: "", de: "", foto: "img/produto47.jpg", link: "https://s.shopee.com.br/7pvZGktt4U" },
   { numero: 46, nome: "Cama montessoriana solteiro rosa", loja: "Shopee", preco: "", de: "", foto: "img/produto46.jpg", link: "https://s.shopee.com.br/60Tv64jZCB" },
