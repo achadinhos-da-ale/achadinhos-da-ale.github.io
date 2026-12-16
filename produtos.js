@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 60, nome: "Piscina dobrável reforçada", loja: "Shopee", preco: "", de: "", foto: "img/produto60.jpg", link: "https://s.shopee.com.br/8fUj6laUlj" },
+  { numero: 59, nome: "Climatizador umidificador 9L", loja: "Shopee", preco: "", de: "", foto: "img/produto59.jpg", link: "https://s.shopee.com.br/BWB5TtdZj" },
+  { numero: 58, nome: "Vela aromática artesanal com tampa de madeira", loja: "Shopee", preco: "", de: "", foto: "img/produto58.jpg", link: "https://s.shopee.com.br/AKcxPXC6nL" },
+  { numero: 57, nome: "Kit 3 lençóis casal 400 fios com elástico", loja: "Shopee", preco: "", de: "", foto: "img/produto57.jpg", link: "https://s.shopee.com.br/60TwTagAU5" },
+  { numero: 56, nome: "Organizador de panelas e tampas ajustável 7 níveis", loja: "Shopee", preco: "", de: "", foto: "img/produto56.jpg", link: "https://s.shopee.com.br/6q35FBwbuS" },
+  { numero: 55, nome: "Aquecedor de leite portátil USB", loja: "Shopee", preco: "", de: "", foto: "img/produto55.jpg", link: "https://s.shopee.com.br/5LEHSfj8Cr" },
   { numero: 54, nome: "Cadeira de praia alta dobrável", loja: "Shopee", preco: "", de: "", foto: "img/produto54.jpg", link: "https://s.shopee.com.br/5qAWG7RkeI" },
   { numero: 53, nome: "Toalha poncho infantil com capuz", loja: "Shopee", preco: "", de: "", foto: "img/produto53.jpg", link: "https://s.shopee.com.br/8AYQlZzs39" },
   { numero: 52, nome: "Jogo de panelas cerâmica antiaderente", loja: "Shopee", preco: "", de: "", foto: "img/produto52.jpg", link: "https://s.shopee.com.br/W902eASXk" },
