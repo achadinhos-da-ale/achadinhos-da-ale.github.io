@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 66, nome: "Cercadinho bebê com trave de gol e cesta de basquete", loja: "Shopee", preco: "", de: "", foto: "img/produto66.jpg", link: "https://s.shopee.com.br/3B9oXixrPj" },
+  { numero: 65, nome: "Moisés portátil com balanço e mosquiteiro", loja: "Shopee", preco: "", de: "", foto: "img/produto65.jpg", link: "https://s.shopee.com.br/qltlWMK0c" },
+  { numero: 64, nome: "Kit 3 toalhas de algodão (2 banho + 1 rosto)", loja: "Shopee", preco: "", de: "", foto: "img/produto64.jpg", link: "https://s.shopee.com.br/1BOgQfsXda" },
+  { numero: 63, nome: "Conjunto masculino de linho (camisa + calça)", loja: "Shopee", preco: "", de: "", foto: "img/produto63.jpg", link: "https://s.shopee.com.br/3qPT3ROJuL" },
+  { numero: 62, nome: "Reservatório dispenser de água para geladeira", loja: "Shopee", preco: "", de: "", foto: "img/produto62.jpg", link: "https://s.shopee.com.br/1W1YtL8ukM" },
+  { numero: 61, nome: "Pillow top protetor de colchão (solteiro ao king)", loja: "Shopee", preco: "", de: "", foto: "img/produto61.jpg", link: "https://s.shopee.com.br/1W1XUFLAaT" },
   { numero: 60, nome: "Piscina dobrável reforçada", loja: "Shopee", preco: "", de: "", foto: "img/produto60.jpg", link: "https://s.shopee.com.br/8fUj6laUlj" },
   { numero: 59, nome: "Climatizador umidificador 9L", loja: "Shopee", preco: "", de: "", foto: "img/produto59.jpg", link: "https://s.shopee.com.br/BWB5TtdZj" },
   { numero: 58, nome: "Vela aromática artesanal com tampa de madeira", loja: "Shopee", preco: "", de: "", foto: "img/produto58.jpg", link: "https://s.shopee.com.br/AKcxPXC6nL" },
