@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 72, nome: "Churrasqueira elétrica vertical", loja: "Shopee", preco: "", de: "", foto: "img/produto72.jpg", link: "https://s.shopee.com.br/BWG4i5vYB" },
+  { numero: 71, nome: "Kit bolsa maternidade com mochila térmica", loja: "Shopee", preco: "", de: "", foto: "img/produto71.jpg", link: "https://s.shopee.com.br/3g68EKD8SE" },
+  { numero: 70, nome: "Cooktop elétrico vitrocerâmico 4 bocas (220V)", loja: "Shopee", preco: "", de: "", foto: "img/produto70.jpg", link: "https://s.shopee.com.br/4Vf8gn4YG1" },
+  { numero: 69, nome: "Kit tratamento capilar com 5 itens", loja: "Shopee", preco: "", de: "", foto: "img/produto69.jpg", link: "https://s.shopee.com.br/1LiBZ86YXQ" },
+  { numero: 68, nome: "Saco de lixo rosa perfumado 15L (40 un.)", loja: "Shopee", preco: "", de: "", foto: "img/produto68.jpg", link: "https://s.shopee.com.br/6L6rxswFUN" },
+  { numero: 67, nome: "Bermuda masculina de sarja slim (36 ao 46)", loja: "Shopee", preco: "", de: "", foto: "img/produto67.jpg", link: "https://s.shopee.com.br/3qPTMGEkJd" },
   { numero: 66, nome: "Cercadinho bebê com trave de gol e cesta de basquete", loja: "Shopee", preco: "", de: "", foto: "img/produto66.jpg", link: "https://s.shopee.com.br/3B9oXixrPj" },
   { numero: 65, nome: "Moisés portátil com balanço e mosquiteiro", loja: "Shopee", preco: "", de: "", foto: "img/produto65.jpg", link: "https://s.shopee.com.br/qltlWMK0c" },
   { numero: 64, nome: "Kit 3 toalhas de algodão (2 banho + 1 rosto)", loja: "Shopee", preco: "", de: "", foto: "img/produto64.jpg", link: "https://s.shopee.com.br/1BOgQfsXda" },
