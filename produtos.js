@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 78, nome: "Churrasqueira elétrica com revestimento de pedra", loja: "Shopee", preco: "", de: "", foto: "img/produto78.jpg", link: "https://s.shopee.com.br/6fjjoTctZU" },
+  { numero: 77, nome: "Cadeira de descanso e balanço para bebê", loja: "Shopee", preco: "", de: "", foto: "img/produto77.jpg", link: "https://s.shopee.com.br/3LTHqI4KZz" },
+  { numero: 76, nome: "Buffet aparador 4 portas", loja: "Shopee", preco: "", de: "", foto: "img/produto76.jpg", link: "https://s.shopee.com.br/9V3p0FvMkY" },
+  { numero: 75, nome: "Vestido longo com fenda e amarração nas costas", loja: "Shopee", preco: "", de: "", foto: "img/produto75.jpg", link: "https://s.shopee.com.br/2LaeIt55ow" },
+  { numero: 74, nome: "Conjunto fitness feminino cintura alta", loja: "Shopee", preco: "", de: "", foto: "img/produto74.jpg", link: "https://s.shopee.com.br/8VBIuvToaj" },
+  { numero: 73, nome: "Kit 2 gel lavante infantil 500ml", loja: "Shopee", preco: "", de: "", foto: "img/produto73.jpg", link: "https://s.shopee.com.br/8AYSK7fges" },
   { numero: 72, nome: "Churrasqueira elétrica vertical", loja: "Shopee", preco: "", de: "", foto: "img/produto72.jpg", link: "https://s.shopee.com.br/BWG4i5vYB" },
   { numero: 71, nome: "Kit bolsa maternidade com mochila térmica", loja: "Shopee", preco: "", de: "", foto: "img/produto71.jpg", link: "https://s.shopee.com.br/3g68EKD8SE" },
   { numero: 70, nome: "Cooktop elétrico vitrocerâmico 4 bocas (220V)", loja: "Shopee", preco: "", de: "", foto: "img/produto70.jpg", link: "https://s.shopee.com.br/4Vf8gn4YG1" },
