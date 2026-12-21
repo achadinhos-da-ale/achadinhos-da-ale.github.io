@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 84, nome: "Saída de maternidade em tricô bordada", loja: "Shopee", preco: "", de: "", foto: "img/produto84.jpg", link: "https://s.shopee.com.br/1gL73GiH9J" },
+  { numero: 83, nome: "Conjunto social feminino blusa + calça pantalona", loja: "Shopee", preco: "", de: "", foto: "img/produto83.jpg", link: "https://s.shopee.com.br/2LamHst9MI" },
+  { numero: 82, nome: "Livro sensorial para bebê com sons e texturas", loja: "Shopee", preco: "", de: "", foto: "img/produto82.jpg", link: "https://s.shopee.com.br/8Ks0zYIQrO" },
+  { numero: 81, nome: "Kit amaciante + perfumador de roupas", loja: "Shopee", preco: "", de: "", foto: "img/produto81.jpg", link: "https://s.shopee.com.br/6q3BlnDo24" },
+  { numero: 80, nome: "Kit alimentação infantil de silicone com ventosa", loja: "Shopee", preco: "", de: "", foto: "img/produto80.jpg", link: "https://s.shopee.com.br/1BOotm179x" },
+  { numero: 79, nome: "Detergente lava-louças neutro 500ml (pacote com 6)", loja: "Shopee", preco: "", de: "", foto: "img/produto79.jpg", link: "https://s.shopee.com.br/2BHMDBehJ1" },
   { numero: 78, nome: "Churrasqueira elétrica com revestimento de pedra", loja: "Shopee", preco: "", de: "", foto: "img/produto78.jpg", link: "https://s.shopee.com.br/6fjjoTctZU" },
   { numero: 77, nome: "Cadeira de descanso e balanço para bebê", loja: "Shopee", preco: "", de: "", foto: "img/produto77.jpg", link: "https://s.shopee.com.br/3LTHqI4KZz" },
   { numero: 76, nome: "Buffet aparador 4 portas", loja: "Shopee", preco: "", de: "", foto: "img/produto76.jpg", link: "https://s.shopee.com.br/9V3p0FvMkY" },
