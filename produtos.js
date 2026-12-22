@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 96, nome: "Jogo educativo de matemática (virar números)", loja: "Shopee", preco: "", de: "", foto: "img/produto96.jpg", link: "https://s.shopee.com.br/2VuGX7QELo" },
+  { numero: 95, nome: "Berço americano 3 em 1 com rodízios", loja: "Shopee", preco: "", de: "", foto: "img/produto95.jpg", link: "https://s.shopee.com.br/70Mf9FkvAJ" },
+  { numero: 94, nome: "Conjunto pantalona um ombro só com cinto", loja: "Shopee", preco: "", de: "", foto: "img/produto94.jpg", link: "https://s.shopee.com.br/6VQLGEmFPo" },
+  { numero: 93, nome: "Kit mochila de rodinhas + mini mochila + estojo", loja: "Shopee", preco: "", de: "", foto: "img/produto93.jpg", link: "https://s.shopee.com.br/2gDVf5kjNx" },
+  { numero: 92, nome: "Amaciante concentrado 5 litros", loja: "Shopee", preco: "", de: "", foto: "img/produto92.jpg", link: "https://s.shopee.com.br/30qVtAeCVW" },
+  { numero: 91, nome: "Ventilador de coluna 48cm 6 pás", loja: "Shopee", preco: "", de: "", foto: "img/produto91.jpg", link: "https://s.shopee.com.br/4B2UWUybk0" },
   { numero: 90, nome: "Bolsa feminina média matelassê", loja: "Shopee", preco: "", de: "", foto: "img/produto90.jpg", link: "https://s.shopee.com.br/2BHNg4hVVy" },
   { numero: 89, nome: "Cômoda infantil 4 gavetas com fraldário", loja: "Shopee", preco: "", de: "", foto: "img/produto89.jpg", link: "https://s.shopee.com.br/6fjgi6lsuw" },
   { numero: 88, nome: "Mochila de rodinhas matelassê coração", loja: "Shopee", preco: "", de: "", foto: "img/produto88.jpg", link: "https://s.shopee.com.br/AUwWpIBxvB" },
