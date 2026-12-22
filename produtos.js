@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 90, nome: "Bolsa feminina média matelassê", loja: "Shopee", preco: "", de: "", foto: "img/produto90.jpg", link: "https://s.shopee.com.br/2BHNg4hVVy" },
+  { numero: 89, nome: "Cômoda infantil 4 gavetas com fraldário", loja: "Shopee", preco: "", de: "", foto: "img/produto89.jpg", link: "https://s.shopee.com.br/6fjgi6lsuw" },
+  { numero: 88, nome: "Mochila de rodinhas matelassê coração", loja: "Shopee", preco: "", de: "", foto: "img/produto88.jpg", link: "https://s.shopee.com.br/AUwWpIBxvB" },
+  { numero: 87, nome: "Caderno de discos personalizado com nome", loja: "Shopee", preco: "", de: "", foto: "img/produto87.jpg", link: "https://s.shopee.com.br/1W1WoOIMV3" },
+  { numero: 86, nome: "Kit pré-escola mochila de rodinhas dinossauro + lancheira", loja: "Shopee", preco: "", de: "", foto: "img/produto86.jpg", link: "https://s.shopee.com.br/9AR9Eh6zqP" },
+  { numero: 85, nome: "Kit 32 pilhas (16 AA + 16 AAA)", loja: "Shopee", preco: "", de: "", foto: "img/produto85.jpg", link: "https://s.shopee.com.br/907hnPdsJg" },
   { numero: 84, nome: "Saída de maternidade em tricô bordada", loja: "Shopee", preco: "", de: "", foto: "img/produto84.jpg", link: "https://s.shopee.com.br/1gL73GiH9J" },
   { numero: 83, nome: "Conjunto social feminino blusa + calça pantalona", loja: "Shopee", preco: "", de: "", foto: "img/produto83.jpg", link: "https://s.shopee.com.br/2LamHst9MI" },
   { numero: 82, nome: "Livro sensorial para bebê com sons e texturas", loja: "Shopee", preco: "", de: "", foto: "img/produto82.jpg", link: "https://s.shopee.com.br/8Ks0zYIQrO" },
