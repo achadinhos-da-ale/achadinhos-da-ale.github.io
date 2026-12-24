@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 102, nome: "Kit pula-pula 2,30m + piscina de bolinhas + escorregador + gangorra", loja: "Shopee", preco: "", de: "", foto: "img/produto102.jpg", link: "https://s.shopee.com.br/3LTPsFxFyg" },
+  { numero: 101, nome: "Kart elétrico infantil", loja: "Shopee", preco: "", de: "", foto: "img/produto101.jpg", link: "https://s.shopee.com.br/W9EUmJF0z" },
+  { numero: 100, nome: "Bicicleta de equilíbrio infantil sem pedal", loja: "Shopee", preco: "", de: "", foto: "img/produto100.jpg", link: "https://s.shopee.com.br/LpoI91YbV" },
+  { numero: 99, nome: "Air fryer 5,6L com timer e controle de temperatura (220V)", loja: "Shopee", preco: "", de: "", foto: "img/produto99.jpg", link: "https://s.shopee.com.br/5LEUFWzk2L" },
+  { numero: 98, nome: "Kit 10 taças de champanhe de acrílico com borda dourada", loja: "Shopee", preco: "", de: "", foto: "img/produto98.jpg", link: "https://s.shopee.com.br/gSeHfqXGR" },
+  { numero: 97, nome: "Frigideira cerâmica antiaderente", loja: "Shopee", preco: "", de: "", foto: "img/produto97.jpg", link: "https://s.shopee.com.br/9Kkd2faSgN" },
   { numero: 96, nome: "Jogo educativo de matemática (virar números)", loja: "Shopee", preco: "", de: "", foto: "img/produto96.jpg", link: "https://s.shopee.com.br/2VuGX7QELo" },
   { numero: 95, nome: "Mini berço 2 em 1 com colchão e trocador", loja: "Shopee", preco: "", de: "", foto: "img/produto95.jpg", link: "https://s.shopee.com.br/4VfKAhXdmC" },
   { numero: 94, nome: "Conjunto pantalona um ombro só com cinto", loja: "Shopee", preco: "", de: "", foto: "img/produto94.jpg", link: "https://s.shopee.com.br/6VQLGEmFPo" },
