@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 108, nome: "Playground infantil 5 em 1 com escorregador e balanço", loja: "Shopee", preco: "", de: "", foto: "img/produto108.jpg", link: "https://s.shopee.com.br/80FFQsZsaj" },
+  { numero: 107, nome: "Andador de bebê musical educativo", loja: "Shopee", preco: "", de: "", foto: "img/produto107.jpg", link: "https://s.shopee.com.br/qm4t2Uumm" },
+  { numero: 106, nome: "Kit tatame EVA colorido 50x50cm 10mm", loja: "Shopee", preco: "", de: "", foto: "img/produto106.jpg", link: "https://s.shopee.com.br/AUwYK6WdHF" },
+  { numero: 105, nome: "Trator cortador de grama a gasolina 14,5HP", loja: "Shopee", preco: "", de: "", foto: "img/produto105.jpg", link: "https://s.shopee.com.br/6L6we8HxVW" },
+  { numero: 104, nome: "Tapete de atividades dobrável 120x120cm", loja: "Shopee", preco: "", de: "", foto: "img/produto104.jpg", link: "https://s.shopee.com.br/9Kkavw2DBz" },
+  { numero: 103, nome: "Ferro de passar a vapor portátil bivolt", loja: "Shopee", preco: "", de: "", foto: "img/produto103.jpg", link: "https://s.shopee.com.br/3B9zhOWKsq" },
   { numero: 102, nome: "Kit pula-pula 2,30m + piscina de bolinhas + escorregador + gangorra", loja: "Shopee", preco: "", de: "", foto: "img/produto102.jpg", link: "https://s.shopee.com.br/3LTPsFxFyg" },
   { numero: 101, nome: "Kart elétrico infantil", loja: "Shopee", preco: "", de: "", foto: "img/produto101.jpg", link: "https://s.shopee.com.br/W9EUmJF0z" },
   { numero: 100, nome: "Bicicleta de equilíbrio infantil sem pedal", loja: "Shopee", preco: "", de: "", foto: "img/produto100.jpg", link: "https://s.shopee.com.br/LpoI91YbV" },
