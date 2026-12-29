@@ -7,6 +7,11 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 119, nome: "Kit 2 pneus 185/60 R15 aro 15", loja: "Shopee", preco: "", de: "", foto: "img/produto119.jpg", link: "https://s.shopee.com.br/1CkaAm9Y3" },
+  { numero: 118, nome: "Colágeno com ácido hialurônico em pó", loja: "Shopee", preco: "", de: "", foto: "img/produto118.jpg", link: "https://s.shopee.com.br/3VmbSM2edf" },
+  { numero: 117, nome: "Medidor de pressão arterial digital de braço", loja: "Shopee", preco: "", de: "", foto: "img/produto117.jpg", link: "https://s.shopee.com.br/BWB5CrqGR" },
+  { numero: 116, nome: "Kit aspirador nasal com estojo e 2 seringas com ponta de silicone", loja: "Shopee", preco: "", de: "", foto: "img/produto116.jpg", link: "https://s.shopee.com.br/4VfL9HuFLI" },
+  { numero: 115, nome: "Sabão em pó lavagem perfeita 800g", loja: "Shopee", preco: "", de: "", foto: "img/produto115.jpg", link: "https://s.shopee.com.br/W98EKgGx6" },
   { numero: 114, nome: "Kit 2 cadeiras de junco com mesinha", loja: "Shopee", preco: "", de: "", foto: "img/produto114.jpg", link: "https://s.shopee.com.br/8VBamy6OMy" },
   { numero: 113, nome: "Mochila de viagem multifuncional expansível", loja: "Shopee", preco: "", de: "", foto: "img/produto113.jpg", link: "https://s.shopee.com.br/60UFo4aqu7" },
   { numero: 112, nome: "Copo infantil de silicone ursinho com canudo", loja: "Shopee", preco: "", de: "", foto: "img/produto112.jpg", link: "https://s.shopee.com.br/9ARCPsjADm" },
