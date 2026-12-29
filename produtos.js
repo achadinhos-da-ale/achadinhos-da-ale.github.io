@@ -7,6 +7,12 @@
 const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEU-LINK-AQUI";
 
 const PRODUTOS = [
+  { numero: 114, nome: "Kit 2 cadeiras de junco com mesinha", loja: "Shopee", preco: "", de: "", foto: "img/produto114.jpg", link: "https://s.shopee.com.br/8VBamy6OMy" },
+  { numero: 113, nome: "Mochila de viagem multifuncional expansível", loja: "Shopee", preco: "", de: "", foto: "img/produto113.jpg", link: "https://s.shopee.com.br/60UFo4aqu7" },
+  { numero: 112, nome: "Copo infantil de silicone ursinho com canudo", loja: "Shopee", preco: "", de: "", foto: "img/produto112.jpg", link: "https://s.shopee.com.br/9ARCPsjADm" },
+  { numero: 111, nome: "Luminária de mesa LED recarregável", loja: "Shopee", preco: "", de: "", foto: "img/produto111.jpg", link: "https://s.shopee.com.br/8fV0ywnVVM" },
+  { numero: 110, nome: "Mini panela elétrica com cesto de vapor", loja: "Shopee", preco: "", de: "", foto: "img/produto110.jpg", link: "https://s.shopee.com.br/70MmzuX2sL" },
+  { numero: 109, nome: "Garrafa térmica inox 800ml com 2 formas de beber", loja: "Shopee", preco: "", de: "", foto: "img/produto109.jpg", link: "https://s.shopee.com.br/8KsAaKomBG" },
   { numero: 108, nome: "Playground infantil 5 em 1 com escorregador e balanço", loja: "Shopee", preco: "", de: "", foto: "img/produto108.jpg", link: "https://s.shopee.com.br/80FFQsZsaj" },
   { numero: 107, nome: "Andador de bebê musical educativo", loja: "Shopee", preco: "", de: "", foto: "img/produto107.jpg", link: "https://s.shopee.com.br/qm4t2Uumm" },
   { numero: 106, nome: "Kit tatame EVA colorido 50x50cm 10mm", loja: "Shopee", preco: "", de: "", foto: "img/produto106.jpg", link: "https://s.shopee.com.br/AUwYK6WdHF" },
