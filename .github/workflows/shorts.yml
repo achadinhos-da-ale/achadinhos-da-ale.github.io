@@ -1,0 +1,43 @@
+name: Agendar Shorts no YouTube
+
+on:
+  push:
+    branches: [main]
+    paths: ["shorts/agenda.json"]
+  schedule:
+    - cron: "15 13 * * *"   # todo dia 10:15 (Brasília), tenta de novo o que faltou
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar
+        run: pip install -q google-api-python-client google-auth
+      - name: Subir Shorts agendados
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python shorts/enviar_shorts.py
+      - name: Guardar o que já subiu
+        run: |
+          if [ -n "$(git status --porcelain shorts/enviados.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add shorts/enviados.json
+            git commit -m "Shorts enviados [skip ci]"
+            git pull --rebase -q
+            git push
+          fi
